@@ -5,7 +5,7 @@ import readline from "readline"
 async function askPermission(
     toolName: string,
     args: Record<string,unknown>,
-    toolUi?: // ToolUi *********************************************
+    toolUi?: // ToolUi **********************************
 ): Promise<boolean> {
     const rl = readline.createInterface({
         input: process.stdin,
