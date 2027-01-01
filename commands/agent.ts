@@ -24,3 +24,16 @@ async function askPermission(
         });
     });
 }
+
+const KNOWN_TOOLS = [
+  'bash',
+  'file_write',
+  'read_file',
+  'grep_search',
+  'find_files',
+  'git',
+  'create_a_subagent',
+  'plan_maker',
+  'skill_maker',
+  'tool_output_read',
+];
